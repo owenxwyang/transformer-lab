@@ -1,0 +1,63 @@
+{
+  "mode": "layout",
+  "model": "7b2547fa",
+  "engine": "v26.11.0",
+  "actions": 344,
+  "checks": 735,
+  "passed": [
+    "启动",
+    "分辨率与控件"
+  ],
+  "status": "PASS",
+  "browser": "Chrome/159.0.8154.113",
+  "nativeClicks": 3,
+  "domClicks": 335,
+  "offline": true,
+  "resolutions": [
+    {
+      "width": 1440,
+      "height": 920,
+      "views": 30,
+      "spill": 0
+    },
+    {
+      "width": 1280,
+      "height": 800,
+      "views": 30,
+      "spill": 0
+    },
+    {
+      "width": 1920,
+      "height": 1080,
+      "views": 30,
+      "spill": 0
+    },
+    {
+      "width": 1024,
+      "height": 768,
+      "views": 30,
+      "spill": 0
+    },
+    {
+      "width": 390,
+      "height": 844,
+      "views": 30,
+      "spill": 0
+    },
+    {
+      "width": 640,
+      "height": 450,
+      "views": 30,
+      "spill": 0
+    },
+    {
+      "width": 320,
+      "height": 680,
+      "views": 30,
+      "spill": 0
+    }
+  ],
+  "elapsedMs": 4829,
+  "runtimeErrors": 0,
+  "externalRequests": 0
+}

@@ -1,0 +1,177 @@
+{
+  "mode": "full",
+  "model": "7b2547fa",
+  "engine": "v26.11.0",
+  "actions": 340,
+  "checks": 365,
+  "passed": [
+    "启动",
+    "首次引导和课程",
+    "冻结权重的脚本与浏览器一致性",
+    "输入边界与局部对照",
+    "十个工作台、二十预设、十项挑战与三十题",
+    "训练权重切换与持久化",
+    "工具失败、超时与确认",
+    "CSV、JSON 与隐私",
+    "禁用存储、损坏记录与权重"
+  ],
+  "status": "PASS",
+  "browser": "Chrome/159.0.8154.113",
+  "nativeClicks": 20,
+  "domClicks": 262,
+  "offline": true,
+  "nodeVsBrowser": {
+    "prefixes": 6,
+    "tol": 1e-10,
+    "max": 5.329070518200751e-15
+  },
+  "stations": [
+    {
+      "i": 1,
+      "presets": [
+        "重复片段",
+        "多语与表情"
+      ],
+      "challenge": true,
+      "quiz": 3
+    },
+    {
+      "i": 2,
+      "presets": [
+        "同字异位",
+        "更换前文"
+      ],
+      "challenge": true,
+      "quiz": 3
+    },
+    {
+      "i": 3,
+      "presets": [
+        "顺序复写",
+        "倒序复写"
+      ],
+      "challenge": true,
+      "quiz": 3
+    },
+    {
+      "i": 4,
+      "presets": [
+        "追踪一层",
+        "移除位置"
+      ],
+      "challenge": true,
+      "quiz": 3
+    },
+    {
+      "i": 5,
+      "presets": [
+        "查询矩阵",
+        "MLP 权重"
+      ],
+      "challenge": true,
+      "quiz": 3
+    },
+    {
+      "i": 6,
+      "presets": [
+        "完整训练",
+        "四条过拟合"
+      ],
+      "challenge": true,
+      "quiz": 3
+    },
+    {
+      "i": 7,
+      "presets": [
+        "确定性复写",
+        "高温探索"
+      ],
+      "challenge": true,
+      "quiz": 3
+    },
+    {
+      "i": 8,
+      "presets": [
+        "短前缀",
+        "接近上限"
+      ],
+      "challenge": true,
+      "quiz": 3
+    },
+    {
+      "i": 9,
+      "presets": [
+        "公告冲突",
+        "同义词召回"
+      ],
+      "challenge": true,
+      "quiz": 3
+    },
+    {
+      "i": 10,
+      "presets": [
+        "班次与换算",
+        "错误恢复"
+      ],
+      "challenge": true,
+      "quiz": 3
+    }
+  ],
+  "trainSteps": 8,
+  "training": {
+    "via": "Worker",
+    "steps": 8,
+    "stamp": "ba1b073c",
+    "max": 2.220446049250313e-16
+  },
+  "kv": {
+    "max": 0,
+    "repeats": 40,
+    "same": true,
+    "rows": [
+      {
+        "n": 5,
+        "ms": 0.4124999940395355,
+        "kvMs": 0.37499998807907103,
+        "bytes": 2560,
+        "diff": 0
+      },
+      {
+        "n": 6,
+        "ms": 0.4750000059604645,
+        "kvMs": 0.1275000035762787,
+        "bytes": 3072,
+        "diff": 0
+      },
+      {
+        "n": 7,
+        "ms": 0.5874999940395356,
+        "kvMs": 0.32249999046325684,
+        "bytes": 3584,
+        "diff": 0
+      },
+      {
+        "n": 8,
+        "ms": 0.6550000011920929,
+        "kvMs": 0.1799999952316284,
+        "bytes": 4096,
+        "diff": 0
+      },
+      {
+        "n": 9,
+        "ms": 0.650000023841858,
+        "kvMs": 0.11749999523162842,
+        "bytes": 4608,
+        "diff": 0
+      }
+    ]
+  },
+  "export": {
+    "bytes": 332750,
+    "snapshots": 11,
+    "csvLines": 10
+  },
+  "elapsedMs": 51685,
+  "runtimeErrors": 0,
+  "externalRequests": 0
+}

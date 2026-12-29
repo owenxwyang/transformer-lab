@@ -1,0 +1,41 @@
+{
+  "node": "v26.11.0",
+  "model": "7b2547fa",
+  "limits": {
+    "forward": 1e-10,
+    "grad": 2e-7,
+    "cache": 1e-10,
+    "sequence": 0,
+    "softmax": 1e-12,
+    "sampling": 0.008,
+    "hand": 1e-12
+  },
+  "maxAbsolute": {
+    "forward": 1.0080825063596421e-13,
+    "grad": 9.416052226124405e-11,
+    "cache": 1.0080825063596421e-13,
+    "sequence": 0,
+    "softmax": 4.440892098500626e-16,
+    "sampling": 0.003180000000000016,
+    "hand": 2.220446049250313e-16
+  },
+  "scalars": {
+    "forward": 24992,
+    "cache": 6576,
+    "sequence": 411,
+    "softmax": 1224,
+    "grad": 180,
+    "hand": 10,
+    "sampling": 13
+  },
+  "freeRunning": {
+    "correct": 600,
+    "n": 600
+  },
+  "split": [
+    5,
+    2,
+    4
+  ],
+  "status": "PASS"
+}

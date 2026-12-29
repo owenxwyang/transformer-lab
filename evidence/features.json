@@ -1,0 +1,1 @@
+{"status":"PASS","roundtrips":66,"distributions":48,"retrievalConfigs":18,"coverage":["codec offsets","special tokens","support","cutoff","KV limits","conflict","no evidence","tool allowlist","retry","budget","consent","checkpoint","session","CSV"]}

@@ -1,0 +1,12 @@
+.DS_Store
+.idea/
+.vscode/
+*.log
+__pycache__/
+*.pyc
+.env
+.env.*
+node_modules/
+/reproduce/
+/resumed/
+/browser-run/

@@ -1,0 +1,28 @@
+{
+  "status": "PASS",
+  "node": "v26.11.0",
+  "runs": [
+    {
+      "id": "7b2547fa",
+      "start": 0,
+      "end": 1200,
+      "seconds": 4.896,
+      "maxWeight": 0,
+      "maxLogits": 0,
+      "maxProb": 0,
+      "exactCheckpoint": true,
+      "holdout": 1
+    },
+    {
+      "id": "7b2547fa",
+      "start": 600,
+      "end": 1200,
+      "seconds": 2.625,
+      "maxWeight": 0,
+      "maxLogits": 0,
+      "maxProb": 0,
+      "exactCheckpoint": true,
+      "holdout": 1
+    }
+  ]
+}
